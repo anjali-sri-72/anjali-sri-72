@@ -2,7 +2,7 @@
 <h3 align="center">MTech Software Engineering Student | MERN Stack Developer | Cloud Enthusiast</h3>
 
 <div>
-<img align="right" height="300" width="500" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDFpZnJ2eThkejg2bWZ4YTc0c2JyYzhzYWE3c2F2cWpjZG5iMmx4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hpXdHPfFI5wTABdDx9/giphy.gif"/>
+<img align="right" height="300" width="500" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcm42eWYyZG15bWJ6dXpnNm5vaTc3M2V3dDd4Nm5ndnF3em91MXNrYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif"/>
 </div>
 <h3 align="left">About Me</h3>
  🎓Final-year <b>Integrated M.Tech Student in Software Engineering</b> <br />  
